@@ -2,7 +2,7 @@
 
 Trail-camera photos → which animal, how far from the camera, and where on the map.
 
-Team 8 · Gothenburg Fixathon 2026 · Challenge 1A · [Pitch deck](https://docs.google.com/presentation/d/1QYMO5GXR5DnzmnnNHxJL2y9fZOLH5NeGN6oM2W774rA) ([PDF](docs/trailscope-pitch-deck.pdf))
+Team 8 · Gothenburg Fixathon 2026 · Challenge 1A · [Pitch deck (PDF)](docs/trailscope-pitch-deck.pdf)
 
 ## Demo video
 
