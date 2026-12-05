@@ -1,0 +1,29 @@
+{
+  "locationName": "37-PL",
+  "deploymentID": "731fea50-cdfd-4a84-8003-0904dbf2eb52",
+  "centre": {
+    "lat": 53.52158559,
+    "lon": 14.33336352
+  },
+  "crs": "EPSG:2180",
+  "crs_name": "ETRS89 / Poland CS92",
+  "bbox_EN": {
+    "minE": 190750.686,
+    "minN": 638599.848,
+    "maxE": 190850.686,
+    "maxN": 638699.848
+  },
+  "size_m": 100.0,
+  "width_px": 1024,
+  "height_px": 1024,
+  "pixel_size_m": 0.09765625,
+  "format": "image/png",
+  "source_wms": "https://mapy.geoportal.gov.pl/wss/service/PZGIK/ORTO/WMS/StandardResolution",
+  "layer": "Raster",
+  "wms_version": "1.3.0",
+  "request_url": "https://mapy.geoportal.gov.pl/wss/service/PZGIK/ORTO/WMS/StandardResolution?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Raster&STYLES=&CRS=EPSG%3A2180&BBOX=638599.848%2C190750.686%2C638699.848%2C190850.686&WIDTH=1024&HEIGHT=1024&FORMAT=image%2Fpng&TRANSPARENT=FALSE",
+  "source_name": "GUGiK - Ortofotomapa dla Polski (Główny Urząd Geodezji i Kartografii)",
+  "licence_and_access": "Fees: 'Brak opłat' (no fees). AccessConstraints (from GetCapabilities): 'Wykorzystanie usługi nie podlega żadnym ograniczeniom z wyłączeniem automatycznego pobierania i kolekcjonowania obrazów (tzw. harvesting). Nie podlega też ograniczeniom wytwarzanie i dalsze wykorzystywanie informacji, która wynika z bezpośredniego użycia usługi lub kompilacji prezentowanych przez nią treści z innymi danymi przestrzennymi.' (Use of the service is not subject to restrictions except automatic harvesting.) No explicit licence identifier or Attribution element in the capabilities.",
+  "attribution": "Source: GUGiK, Ortofotomapa dla Polski (WMS), accessed via https://mapy.geoportal.gov.pl ; contact gugik@gugik.gov.pl",
+  "notes": "WGS84 lat/lon used directly for ETRS89 (difference ~1 m, negligible at 10 cm/px scale)"
+}

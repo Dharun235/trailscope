@@ -1,0 +1,20 @@
+[project]
+name = "trailscope"
+version = "0.1.0"
+description = "Trail-camera photos -> species, distance and map position (Team 8, Gothenburg Fixathon 2026)"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "speciesnet>=5.0",       # Google SpeciesNet: animal detector + species classifier
+    "opencv-python",
+    "fastapi",               # web server
+    "uvicorn",
+    "iso3166>=3.0.0",        # country codes for the species filter
+    "reverse-geocoder>=1.5.1",  # country from GPS, offline
+    "timm>=1.0.31",          # Metric3D v2 depth model (loaded through torch.hub)
+    "mmengine>=0.10.7",      # needed by Metric3D
+]
+
+[tool.uv]
+package = false
+

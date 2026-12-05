@@ -1,0 +1,29 @@
+{
+  "locationName": "33-DE",
+  "deploymentID": "271b85a3-d882-4787-b943-bfec31314374",
+  "centre": {
+    "lat": 53.520464,
+    "lon": 14.220539
+  },
+  "crs": "EPSG:25833",
+  "crs_name": "ETRS89 / UTM zone 33N",
+  "bbox_EN": {
+    "minE": 448271.761,
+    "minN": 5930403.055,
+    "maxE": 448371.761,
+    "maxN": 5930503.055
+  },
+  "size_m": 100.0,
+  "width_px": 1024,
+  "height_px": 1024,
+  "pixel_size_m": 0.09765625,
+  "format": "image/png",
+  "source_wms": "https://www.geodaten-mv.de/dienste/adv_dop",
+  "layer": "mv_dop",
+  "wms_version": "1.3.0",
+  "request_url": "https://www.geodaten-mv.de/dienste/adv_dop?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=mv_dop&STYLES=&CRS=EPSG%3A25833&BBOX=448271.761%2C5930403.055%2C448371.761%2C5930503.055&WIDTH=1024&HEIGHT=1024&FORMAT=image%2Fpng&TRANSPARENT=FALSE",
+  "source_name": "Landesamt für Innere Verwaltung Mecklenburg-Vorpommern (LAIV M-V), Digitale Orthophotos (DOP) Mecklenburg-Vorpommern",
+  "licence_and_access": "Fees: 'Es gelten keine Bedingungen' (no conditions). AccessConstraints (from GetCapabilities): licensee must show a clearly visible source notice on any public display, publication or external use: '© GeoBasis-DE/M-V <Jahr der letzten Datenlieferung>'. The capabilities leave the year as a placeholder; 2025 is used. No dl-de/by-2-0 licence identifier is given in the capabilities.",
+  "attribution": "© GeoBasis-DE/M-V 2025",
+  "notes": "WGS84 lat/lon transformed to ETRS89 / UTM 33N (EPSG:25833) with geo.wgs84_to_25833; 100 m box centred on the camera"
+}

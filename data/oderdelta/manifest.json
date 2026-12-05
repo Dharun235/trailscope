@@ -1,0 +1,1642 @@
+{
+  "description": "Trailscope demo subset: Oder Delta camera-trap images (CC BY 4.0) with aerial orthophotos",
+  "source": {
+    "dataset": "Camera trap observations in Oder Delta, 2022 to 2024",
+    "citation": "Sharma S, Brenner W, Kozyra K, Mittelman P, Fernández N (2026). Camera trap observations in Oder Delta, 2022 to 2024. Version 1. Camtrap DP dataset. https://ipt.idiv.de/resource?r=oder_delta_camtrap1&amp;v=1",
+    "licence": "CC-BY-4.0 (data and media)",
+    "doi_or_url": "https://ipt.idiv.de/resource?r=oder_delta_camtrap1&v=1"
+  },
+  "createdBy": "Trailscope demo scripts (scripts/rank.py, fetch_images.py, ortho.py, make_manifest.py)",
+  "localPathsRelativeTo": "data/oderdelta/",
+  "deployments": [
+    {
+      "deploymentID": "ee3a3096-e04f-41b1-ba73-4ae7972f39f2",
+      "locationName": "36-PL",
+      "latitude": 53.519568,
+      "longitude": 14.325634,
+      "cameraHeight": 0.5,
+      "cameraModel": "Reconyx-HC600 HYPERFIRE",
+      "deploymentStart": "2024-06-04T17:08:35Z",
+      "deploymentEnd": "2024-10-24T15:07:06Z",
+      "imageCount": 12,
+      "animalImageCount": 10,
+      "blankImageCount": 2,
+      "ortho": {
+        "path": "36-PL/ortho.png",
+        "meta": "36-PL/ortho.json"
+      },
+      "images": [
+        {
+          "mediaID": "5271ea45-eaeb-4499-883f-ea5d2d09421c",
+          "timestamp": "2024-06-10T22:46:29Z",
+          "eventID": "2a4410f9-5c8e-4b5f-b4d6-34b1d9d05a30",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "36-PL/5271ea45-eaeb-4499-883f-ea5d2d09421c.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/5271ea45-eaeb-4499-883f-ea5d2d09421c/file"
+        },
+        {
+          "mediaID": "7b57a118-2e12-4776-83f9-2e79307c060e",
+          "timestamp": "2024-06-10T22:46:30Z",
+          "eventID": "2a4410f9-5c8e-4b5f-b4d6-34b1d9d05a30",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "36-PL/7b57a118-2e12-4776-83f9-2e79307c060e.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/7b57a118-2e12-4776-83f9-2e79307c060e/file"
+        },
+        {
+          "mediaID": "6a5fdfb1-f35b-4a92-850d-cfc36571eed9",
+          "timestamp": "2024-06-10T22:46:30Z",
+          "eventID": "2a4410f9-5c8e-4b5f-b4d6-34b1d9d05a30",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "36-PL/6a5fdfb1-f35b-4a92-850d-cfc36571eed9.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/6a5fdfb1-f35b-4a92-850d-cfc36571eed9/file"
+        },
+        {
+          "mediaID": "6b18f000-adc3-4acd-b9b3-172e43793935",
+          "timestamp": "2024-06-10T22:46:31Z",
+          "eventID": "2a4410f9-5c8e-4b5f-b4d6-34b1d9d05a30",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "36-PL/6b18f000-adc3-4acd-b9b3-172e43793935.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/6b18f000-adc3-4acd-b9b3-172e43793935/file"
+        },
+        {
+          "mediaID": "8e4fae70-a453-45db-9336-688eadf9b6dc",
+          "timestamp": "2024-06-10T22:46:32Z",
+          "eventID": "2a4410f9-5c8e-4b5f-b4d6-34b1d9d05a30",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "36-PL/8e4fae70-a453-45db-9336-688eadf9b6dc.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/8e4fae70-a453-45db-9336-688eadf9b6dc/file"
+        },
+        {
+          "mediaID": "f60a125c-2d03-4dcb-9593-ae77e1bb85ae",
+          "timestamp": "2024-06-10T22:46:33Z",
+          "eventID": "2a4410f9-5c8e-4b5f-b4d6-34b1d9d05a30",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "36-PL/f60a125c-2d03-4dcb-9593-ae77e1bb85ae.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/f60a125c-2d03-4dcb-9593-ae77e1bb85ae/file"
+        },
+        {
+          "mediaID": "d9999067-9a4d-425f-b517-6fdb613ac810",
+          "timestamp": "2024-06-10T22:46:34Z",
+          "eventID": "2a4410f9-5c8e-4b5f-b4d6-34b1d9d05a30",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "36-PL/d9999067-9a4d-425f-b517-6fdb613ac810.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/d9999067-9a4d-425f-b517-6fdb613ac810/file"
+        },
+        {
+          "mediaID": "ae3ea9bf-1bbc-4bfd-a5a6-184af0ff78aa",
+          "timestamp": "2024-06-10T22:46:35Z",
+          "eventID": "2a4410f9-5c8e-4b5f-b4d6-34b1d9d05a30",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "36-PL/ae3ea9bf-1bbc-4bfd-a5a6-184af0ff78aa.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/ae3ea9bf-1bbc-4bfd-a5a6-184af0ff78aa/file"
+        },
+        {
+          "mediaID": "e72aa70d-f4d3-4015-a4d0-4c8cb2a8e49c",
+          "timestamp": "2024-06-10T22:46:35Z",
+          "eventID": "2a4410f9-5c8e-4b5f-b4d6-34b1d9d05a30",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "36-PL/e72aa70d-f4d3-4015-a4d0-4c8cb2a8e49c.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/e72aa70d-f4d3-4015-a4d0-4c8cb2a8e49c/file"
+        },
+        {
+          "mediaID": "9ce19e6d-dd13-401f-b39b-44af696ac94a",
+          "timestamp": "2024-06-10T22:46:42Z",
+          "eventID": "2a4410f9-5c8e-4b5f-b4d6-34b1d9d05a30",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "36-PL/9ce19e6d-dd13-401f-b39b-44af696ac94a.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/9ce19e6d-dd13-401f-b39b-44af696ac94a/file"
+        },
+        {
+          "mediaID": "b00c3e69-cd92-456f-87e0-bf47721522b8",
+          "timestamp": "2024-06-07T00:54:34Z",
+          "eventID": "8385a075-1cc9-441d-9929-5de973d6a715",
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "36-PL/b00c3e69-cd92-456f-87e0-bf47721522b8.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/b00c3e69-cd92-456f-87e0-bf47721522b8/file"
+        },
+        {
+          "mediaID": "5e5fb2f2-7787-4c3f-9302-8bac8567bc68",
+          "timestamp": "2024-06-07T00:54:35Z",
+          "eventID": "8385a075-1cc9-441d-9929-5de973d6a715",
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "36-PL/5e5fb2f2-7787-4c3f-9302-8bac8567bc68.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/5e5fb2f2-7787-4c3f-9302-8bac8567bc68/file"
+        }
+      ],
+      "role": "archived"
+    },
+    {
+      "deploymentID": "731fea50-cdfd-4a84-8003-0904dbf2eb52",
+      "locationName": "37-PL",
+      "latitude": 53.52158559,
+      "longitude": 14.33336352,
+      "cameraHeight": 0.5,
+      "cameraModel": "Reconyx-HC600 HYPERFIRE",
+      "deploymentStart": "2024-06-04T11:14:05Z",
+      "deploymentEnd": "2024-10-24T15:21:18Z",
+      "imageCount": 12,
+      "animalImageCount": 10,
+      "blankImageCount": 2,
+      "ortho": {
+        "path": "37-PL/ortho.png",
+        "meta": "37-PL/ortho.json"
+      },
+      "images": [
+        {
+          "mediaID": "0b66c1de-e1c4-465c-8533-f5248694199e",
+          "timestamp": "2024-07-22T05:28:47Z",
+          "eventID": "9c580a85-1b9b-443c-a147-d9999b74bf84",
+          "species": [
+            "Capreolus capreolus",
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "37-PL/0b66c1de-e1c4-465c-8533-f5248694199e.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/0b66c1de-e1c4-465c-8533-f5248694199e/file"
+        },
+        {
+          "mediaID": "a46d15ae-8ef9-44cb-b163-c486bcb154a6",
+          "timestamp": "2024-07-22T05:28:49Z",
+          "eventID": "9c580a85-1b9b-443c-a147-d9999b74bf84",
+          "species": [
+            "Capreolus capreolus",
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "37-PL/a46d15ae-8ef9-44cb-b163-c486bcb154a6.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/a46d15ae-8ef9-44cb-b163-c486bcb154a6/file"
+        },
+        {
+          "mediaID": "2be0bf53-1ef0-40ae-a7aa-3592bd2f31fe",
+          "timestamp": "2024-07-22T05:28:50Z",
+          "eventID": "9c580a85-1b9b-443c-a147-d9999b74bf84",
+          "species": [
+            "Capreolus capreolus",
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "37-PL/2be0bf53-1ef0-40ae-a7aa-3592bd2f31fe.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/2be0bf53-1ef0-40ae-a7aa-3592bd2f31fe/file"
+        },
+        {
+          "mediaID": "0de9f847-8414-4fae-9a02-6e0aa7d0fe8c",
+          "timestamp": "2024-07-22T05:29:15Z",
+          "eventID": "9c580a85-1b9b-443c-a147-d9999b74bf84",
+          "species": [
+            "Capreolus capreolus",
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "37-PL/0de9f847-8414-4fae-9a02-6e0aa7d0fe8c.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/0de9f847-8414-4fae-9a02-6e0aa7d0fe8c/file"
+        },
+        {
+          "mediaID": "06b982ec-e28f-4acb-93a5-0b57625442dc",
+          "timestamp": "2024-07-22T05:29:16Z",
+          "eventID": "9c580a85-1b9b-443c-a147-d9999b74bf84",
+          "species": [
+            "Capreolus capreolus",
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "37-PL/06b982ec-e28f-4acb-93a5-0b57625442dc.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/06b982ec-e28f-4acb-93a5-0b57625442dc/file"
+        },
+        {
+          "mediaID": "7f2c46d3-dd17-42dd-b065-88d4964296d6",
+          "timestamp": "2024-07-22T05:29:18Z",
+          "eventID": "9c580a85-1b9b-443c-a147-d9999b74bf84",
+          "species": [
+            "Capreolus capreolus",
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "37-PL/7f2c46d3-dd17-42dd-b065-88d4964296d6.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/7f2c46d3-dd17-42dd-b065-88d4964296d6/file"
+        },
+        {
+          "mediaID": "176484f9-85cc-4e74-ba8b-3f4698a99934",
+          "timestamp": "2024-07-22T05:30:57Z",
+          "eventID": "9c580a85-1b9b-443c-a147-d9999b74bf84",
+          "species": [
+            "Capreolus capreolus",
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "37-PL/176484f9-85cc-4e74-ba8b-3f4698a99934.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/176484f9-85cc-4e74-ba8b-3f4698a99934/file"
+        },
+        {
+          "mediaID": "d98bb11c-519e-49cb-8fa2-1d07db37f35c",
+          "timestamp": "2024-07-22T05:30:59Z",
+          "eventID": "9c580a85-1b9b-443c-a147-d9999b74bf84",
+          "species": [
+            "Capreolus capreolus",
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "37-PL/d98bb11c-519e-49cb-8fa2-1d07db37f35c.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/d98bb11c-519e-49cb-8fa2-1d07db37f35c/file"
+        },
+        {
+          "mediaID": "89ad7ba6-a45e-4f25-93cc-44803ef618ab",
+          "timestamp": "2024-07-22T05:31:00Z",
+          "eventID": "9c580a85-1b9b-443c-a147-d9999b74bf84",
+          "species": [
+            "Capreolus capreolus",
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "37-PL/89ad7ba6-a45e-4f25-93cc-44803ef618ab.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/89ad7ba6-a45e-4f25-93cc-44803ef618ab/file"
+        },
+        {
+          "mediaID": "25240bdf-8931-472f-8b6a-a659b5dbea9a",
+          "timestamp": "2024-07-22T05:31:15Z",
+          "eventID": "9c580a85-1b9b-443c-a147-d9999b74bf84",
+          "species": [
+            "Capreolus capreolus",
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "37-PL/25240bdf-8931-472f-8b6a-a659b5dbea9a.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/25240bdf-8931-472f-8b6a-a659b5dbea9a/file"
+        },
+        {
+          "mediaID": "4f2b3c36-15aa-411c-909f-74b6c5b60659",
+          "timestamp": "2024-06-08T20:53:33Z",
+          "eventID": "c4159790-0f1f-4c99-96b0-8beccda7e885",
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "37-PL/4f2b3c36-15aa-411c-909f-74b6c5b60659.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/4f2b3c36-15aa-411c-909f-74b6c5b60659/file"
+        },
+        {
+          "mediaID": "3e8d8fe0-65f4-42a2-8d3e-48740ca4b192",
+          "timestamp": "2024-06-08T20:53:33Z",
+          "eventID": "c4159790-0f1f-4c99-96b0-8beccda7e885",
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "37-PL/3e8d8fe0-65f4-42a2-8d3e-48740ca4b192.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/3e8d8fe0-65f4-42a2-8d3e-48740ca4b192/file"
+        }
+      ],
+      "role": "archived"
+    },
+    {
+      "deploymentID": "568b771c-1521-4426-990e-2b2e6dbda014",
+      "locationName": "94-PL",
+      "latitude": 53.691025,
+      "longitude": 14.282756,
+      "cameraHeight": 0.5,
+      "cameraModel": "Reconyx-HC600 HYPERFIRE",
+      "deploymentStart": "2024-06-04T14:26:18Z",
+      "deploymentEnd": "2024-10-24T10:42:43Z",
+      "imageCount": 12,
+      "animalImageCount": 10,
+      "blankImageCount": 2,
+      "ortho": {
+        "path": "94-PL/ortho.png",
+        "meta": "94-PL/ortho.json"
+      },
+      "images": [
+        {
+          "mediaID": "5ae1595a-099f-4f44-bbee-176e18e8dbff",
+          "timestamp": "2024-06-12T23:32:26Z",
+          "eventID": "6dc6764d-820b-464a-8ca9-d90f0e27a0d7",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "94-PL/5ae1595a-099f-4f44-bbee-176e18e8dbff.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/5ae1595a-099f-4f44-bbee-176e18e8dbff/file"
+        },
+        {
+          "mediaID": "282e4bd3-d0a8-4f2d-b9d4-03772e038b36",
+          "timestamp": "2024-06-12T23:32:27Z",
+          "eventID": "6dc6764d-820b-464a-8ca9-d90f0e27a0d7",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "94-PL/282e4bd3-d0a8-4f2d-b9d4-03772e038b36.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/282e4bd3-d0a8-4f2d-b9d4-03772e038b36/file"
+        },
+        {
+          "mediaID": "74860251-5e48-4aa9-88bc-479c6be42329",
+          "timestamp": "2024-06-12T23:32:28Z",
+          "eventID": "6dc6764d-820b-464a-8ca9-d90f0e27a0d7",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "94-PL/74860251-5e48-4aa9-88bc-479c6be42329.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/74860251-5e48-4aa9-88bc-479c6be42329/file"
+        },
+        {
+          "mediaID": "7ca5b7d3-b1fe-419a-986f-9f25e73ba8d2",
+          "timestamp": "2024-06-12T23:32:29Z",
+          "eventID": "6dc6764d-820b-464a-8ca9-d90f0e27a0d7",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "94-PL/7ca5b7d3-b1fe-419a-986f-9f25e73ba8d2.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/7ca5b7d3-b1fe-419a-986f-9f25e73ba8d2/file"
+        },
+        {
+          "mediaID": "5d5cc14e-0d41-4947-aae0-61e261fddd17",
+          "timestamp": "2024-06-12T23:32:30Z",
+          "eventID": "6dc6764d-820b-464a-8ca9-d90f0e27a0d7",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "94-PL/5d5cc14e-0d41-4947-aae0-61e261fddd17.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/5d5cc14e-0d41-4947-aae0-61e261fddd17/file"
+        },
+        {
+          "mediaID": "c957e658-6b40-4d72-bd72-294e9e31c7e5",
+          "timestamp": "2024-06-12T23:32:30Z",
+          "eventID": "6dc6764d-820b-464a-8ca9-d90f0e27a0d7",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "94-PL/c957e658-6b40-4d72-bd72-294e9e31c7e5.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/c957e658-6b40-4d72-bd72-294e9e31c7e5/file"
+        },
+        {
+          "mediaID": "40c96613-0fda-4b0d-b3da-c4ccd3d1317a",
+          "timestamp": "2024-06-12T23:32:32Z",
+          "eventID": "6dc6764d-820b-464a-8ca9-d90f0e27a0d7",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "94-PL/40c96613-0fda-4b0d-b3da-c4ccd3d1317a.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/40c96613-0fda-4b0d-b3da-c4ccd3d1317a/file"
+        },
+        {
+          "mediaID": "08600374-c45e-4550-8505-f62ed1b59fc8",
+          "timestamp": "2024-06-12T23:32:32Z",
+          "eventID": "6dc6764d-820b-464a-8ca9-d90f0e27a0d7",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "94-PL/08600374-c45e-4550-8505-f62ed1b59fc8.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/08600374-c45e-4550-8505-f62ed1b59fc8/file"
+        },
+        {
+          "mediaID": "f6c2dab6-1e72-4502-b071-cd20393a18c7",
+          "timestamp": "2024-06-12T23:32:33Z",
+          "eventID": "6dc6764d-820b-464a-8ca9-d90f0e27a0d7",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "94-PL/f6c2dab6-1e72-4502-b071-cd20393a18c7.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/f6c2dab6-1e72-4502-b071-cd20393a18c7/file"
+        },
+        {
+          "mediaID": "9f94f98a-5f22-4f26-b23b-e08e6792c01e",
+          "timestamp": "2024-06-12T23:33:48Z",
+          "eventID": "6dc6764d-820b-464a-8ca9-d90f0e27a0d7",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "94-PL/9f94f98a-5f22-4f26-b23b-e08e6792c01e.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/9f94f98a-5f22-4f26-b23b-e08e6792c01e/file"
+        },
+        {
+          "mediaID": "b9eb753b-3539-45ca-ac44-e30a3cafa71a",
+          "timestamp": "2024-06-04T19:56:01Z",
+          "eventID": "7dca4970-ed42-44b5-84bf-671a70b0fa41",
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "94-PL/b9eb753b-3539-45ca-ac44-e30a3cafa71a.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/b9eb753b-3539-45ca-ac44-e30a3cafa71a/file"
+        },
+        {
+          "mediaID": "91249b92-c231-45e1-8947-41a42c32c75b",
+          "timestamp": "2024-06-04T19:56:02Z",
+          "eventID": "7dca4970-ed42-44b5-84bf-671a70b0fa41",
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "94-PL/91249b92-c231-45e1-8947-41a42c32c75b.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/91249b92-c231-45e1-8947-41a42c32c75b/file"
+        }
+      ],
+      "role": "archived"
+    },
+    {
+      "deploymentID": "292f5569-8082-4a26-a756-708833e3071b",
+      "locationName": "72-DE",
+      "latitude": 53.606906,
+      "longitude": 14.281311,
+      "cameraHeight": 0.5,
+      "cameraModel": "Reconyx-HC600 HYPERFIRE",
+      "deploymentStart": "2024-06-02T09:29:52Z",
+      "deploymentEnd": "2024-10-22T14:09:57Z",
+      "imageCount": 14,
+      "animalImageCount": 12,
+      "blankImageCount": 2,
+      "ortho": {
+        "path": "72-DE/ortho.png",
+        "meta": "72-DE/ortho.json"
+      },
+      "images": [
+        {
+          "mediaID": "57792c8a-5c23-4ba5-bfe5-197dde28e5d6",
+          "timestamp": "2024-06-07T14:49:56Z",
+          "eventID": "402cb3f8-3dc8-4c69-bee6-277b9f21f09b",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "72-DE/57792c8a-5c23-4ba5-bfe5-197dde28e5d6.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/57792c8a-5c23-4ba5-bfe5-197dde28e5d6/file"
+        },
+        {
+          "mediaID": "34f80592-5aa7-46f3-809c-099b52711896",
+          "timestamp": "2024-06-07T14:49:57Z",
+          "eventID": "402cb3f8-3dc8-4c69-bee6-277b9f21f09b",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "72-DE/34f80592-5aa7-46f3-809c-099b52711896.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/34f80592-5aa7-46f3-809c-099b52711896/file"
+        },
+        {
+          "mediaID": "0d7282e5-3862-40ff-8859-79022f37154b",
+          "timestamp": "2024-06-07T14:49:58Z",
+          "eventID": "402cb3f8-3dc8-4c69-bee6-277b9f21f09b",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "72-DE/0d7282e5-3862-40ff-8859-79022f37154b.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/0d7282e5-3862-40ff-8859-79022f37154b/file"
+        },
+        {
+          "mediaID": "92f9814a-f651-4e58-aaad-6b6d01fc845c",
+          "timestamp": "2024-06-18T12:54:43Z",
+          "eventID": "638ce30d-56e1-477d-8987-f6dd5039859d",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 4,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "72-DE/92f9814a-f651-4e58-aaad-6b6d01fc845c.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/92f9814a-f651-4e58-aaad-6b6d01fc845c/file"
+        },
+        {
+          "mediaID": "eabbec31-9d97-4b8d-bc36-2017b12b0ec0",
+          "timestamp": "2024-06-18T12:54:44Z",
+          "eventID": "638ce30d-56e1-477d-8987-f6dd5039859d",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 4,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "72-DE/eabbec31-9d97-4b8d-bc36-2017b12b0ec0.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/eabbec31-9d97-4b8d-bc36-2017b12b0ec0/file"
+        },
+        {
+          "mediaID": "07856f98-ae82-4083-82e6-55fc87cac8e9",
+          "timestamp": "2024-06-18T12:54:44Z",
+          "eventID": "638ce30d-56e1-477d-8987-f6dd5039859d",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 4,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "72-DE/07856f98-ae82-4083-82e6-55fc87cac8e9.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/07856f98-ae82-4083-82e6-55fc87cac8e9/file"
+        },
+        {
+          "mediaID": "1e682fdb-a7e9-49c6-af2a-a7323a7c012c",
+          "timestamp": "2024-06-08T13:58:11Z",
+          "eventID": "87377e25-bd7c-4e7d-b2f5-b158bc1c078b",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "72-DE/1e682fdb-a7e9-49c6-af2a-a7323a7c012c.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/1e682fdb-a7e9-49c6-af2a-a7323a7c012c/file"
+        },
+        {
+          "mediaID": "bf24ba74-4421-4740-a339-4cc93011f014",
+          "timestamp": "2024-06-08T13:58:12Z",
+          "eventID": "87377e25-bd7c-4e7d-b2f5-b158bc1c078b",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "72-DE/bf24ba74-4421-4740-a339-4cc93011f014.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/bf24ba74-4421-4740-a339-4cc93011f014/file"
+        },
+        {
+          "mediaID": "652a1e81-d759-4a8d-9de6-de3c7fe26e8a",
+          "timestamp": "2024-06-08T13:58:12Z",
+          "eventID": "87377e25-bd7c-4e7d-b2f5-b158bc1c078b",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "72-DE/652a1e81-d759-4a8d-9de6-de3c7fe26e8a.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/652a1e81-d759-4a8d-9de6-de3c7fe26e8a/file"
+        },
+        {
+          "mediaID": "80dd2cef-6727-44e7-9d33-35fb9ba7b8df",
+          "timestamp": "2024-06-18T11:16:58Z",
+          "eventID": "ed877499-8112-4b87-bd5d-53d68ae0abe0",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "72-DE/80dd2cef-6727-44e7-9d33-35fb9ba7b8df.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/80dd2cef-6727-44e7-9d33-35fb9ba7b8df/file"
+        },
+        {
+          "mediaID": "ba9462e1-c42c-4f25-9365-65c3ea083167",
+          "timestamp": "2024-06-18T11:17:00Z",
+          "eventID": "ed877499-8112-4b87-bd5d-53d68ae0abe0",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "72-DE/ba9462e1-c42c-4f25-9365-65c3ea083167.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/ba9462e1-c42c-4f25-9365-65c3ea083167/file"
+        },
+        {
+          "mediaID": "2dadc683-8da6-4e90-91cc-41ff2268b94f",
+          "timestamp": "2024-06-18T11:17:00Z",
+          "eventID": "ed877499-8112-4b87-bd5d-53d68ae0abe0",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "72-DE/2dadc683-8da6-4e90-91cc-41ff2268b94f.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/2dadc683-8da6-4e90-91cc-41ff2268b94f/file"
+        },
+        {
+          "mediaID": "23a1d9e8-6ebb-44a5-8906-19721235ae32",
+          "timestamp": "2024-06-05T12:27:45Z",
+          "eventID": null,
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "72-DE/23a1d9e8-6ebb-44a5-8906-19721235ae32.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/23a1d9e8-6ebb-44a5-8906-19721235ae32/file"
+        },
+        {
+          "mediaID": "974b60ae-fb86-4128-9466-4ab97da5945c",
+          "timestamp": "2024-08-13T13:31:49Z",
+          "eventID": null,
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "72-DE/974b60ae-fb86-4128-9466-4ab97da5945c.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/974b60ae-fb86-4128-9466-4ab97da5945c/file"
+        }
+      ],
+      "role": "demo-primary",
+      "cluster": "72-DE"
+    },
+    {
+      "deploymentID": "271b85a3-d882-4787-b943-bfec31314374",
+      "locationName": "33-DE",
+      "latitude": 53.520464,
+      "longitude": 14.220539,
+      "cameraHeight": 0.5,
+      "cameraModel": "Reconyx-HC600 HYPERFIRE",
+      "deploymentStart": "2024-06-01T12:03:16Z",
+      "deploymentEnd": "2024-10-21T11:48:38Z",
+      "imageCount": 14,
+      "animalImageCount": 12,
+      "blankImageCount": 2,
+      "ortho": {
+        "path": "33-DE/ortho.png",
+        "meta": "33-DE/ortho.json"
+      },
+      "images": [
+        {
+          "mediaID": "a4e41246-df0e-4c53-8712-cdd9326df7f8",
+          "timestamp": "2024-06-05T16:28:48Z",
+          "eventID": "c8d29430-49c8-46b3-bb88-7b548970b042",
+          "species": [
+            "Dama dama"
+          ],
+          "count": 3,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "33-DE/a4e41246-df0e-4c53-8712-cdd9326df7f8.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/a4e41246-df0e-4c53-8712-cdd9326df7f8/file"
+        },
+        {
+          "mediaID": "558d603c-2433-4579-8299-27867974ee03",
+          "timestamp": "2024-06-05T16:28:49Z",
+          "eventID": "c8d29430-49c8-46b3-bb88-7b548970b042",
+          "species": [
+            "Dama dama"
+          ],
+          "count": 3,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "33-DE/558d603c-2433-4579-8299-27867974ee03.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/558d603c-2433-4579-8299-27867974ee03/file"
+        },
+        {
+          "mediaID": "c36d43cd-be8b-4c3e-b17e-09b2ca864c9d",
+          "timestamp": "2024-06-05T16:28:49Z",
+          "eventID": "c8d29430-49c8-46b3-bb88-7b548970b042",
+          "species": [
+            "Dama dama"
+          ],
+          "count": 3,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "33-DE/c36d43cd-be8b-4c3e-b17e-09b2ca864c9d.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/c36d43cd-be8b-4c3e-b17e-09b2ca864c9d/file"
+        },
+        {
+          "mediaID": "0f261dfc-5baa-446f-aef6-43772fff93f4",
+          "timestamp": "2024-06-03T10:10:38Z",
+          "eventID": "80f26965-43b4-49ce-a4dc-9cc61ba3e997",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "33-DE/0f261dfc-5baa-446f-aef6-43772fff93f4.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/0f261dfc-5baa-446f-aef6-43772fff93f4/file"
+        },
+        {
+          "mediaID": "51a4d752-75c4-4626-b603-6fd053210f81",
+          "timestamp": "2024-06-03T10:10:39Z",
+          "eventID": "80f26965-43b4-49ce-a4dc-9cc61ba3e997",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "33-DE/51a4d752-75c4-4626-b603-6fd053210f81.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/51a4d752-75c4-4626-b603-6fd053210f81/file"
+        },
+        {
+          "mediaID": "193e6a80-e54c-42c8-b29b-10a0758bf954",
+          "timestamp": "2024-06-03T10:10:39Z",
+          "eventID": "80f26965-43b4-49ce-a4dc-9cc61ba3e997",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "33-DE/193e6a80-e54c-42c8-b29b-10a0758bf954.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/193e6a80-e54c-42c8-b29b-10a0758bf954/file"
+        },
+        {
+          "mediaID": "902be93a-607d-4bbb-b625-babae887509a",
+          "timestamp": "2024-06-05T15:27:09Z",
+          "eventID": "a4a6147f-f68d-4b2f-acb4-fbeb29a92fec",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "33-DE/902be93a-607d-4bbb-b625-babae887509a.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/902be93a-607d-4bbb-b625-babae887509a/file"
+        },
+        {
+          "mediaID": "17355bc3-7ff0-412d-8dce-0745d73e8ed3",
+          "timestamp": "2024-06-05T15:27:10Z",
+          "eventID": "a4a6147f-f68d-4b2f-acb4-fbeb29a92fec",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "33-DE/17355bc3-7ff0-412d-8dce-0745d73e8ed3.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/17355bc3-7ff0-412d-8dce-0745d73e8ed3/file"
+        },
+        {
+          "mediaID": "ce369059-feb9-4c9f-a7a5-a3d24e560502",
+          "timestamp": "2024-06-05T15:27:11Z",
+          "eventID": "a4a6147f-f68d-4b2f-acb4-fbeb29a92fec",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "33-DE/ce369059-feb9-4c9f-a7a5-a3d24e560502.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/ce369059-feb9-4c9f-a7a5-a3d24e560502/file"
+        },
+        {
+          "mediaID": "e7d923fa-c800-4568-8a7b-01390193410f",
+          "timestamp": "2024-06-05T16:26:19Z",
+          "eventID": "fad4e008-883e-4917-a31e-91474c35d90c",
+          "species": [
+            "Dama dama"
+          ],
+          "count": 2,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "33-DE/e7d923fa-c800-4568-8a7b-01390193410f.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/e7d923fa-c800-4568-8a7b-01390193410f/file"
+        },
+        {
+          "mediaID": "fde5fd38-063a-47e0-a613-87fdbc669532",
+          "timestamp": "2024-06-05T16:26:20Z",
+          "eventID": "fad4e008-883e-4917-a31e-91474c35d90c",
+          "species": [
+            "Dama dama"
+          ],
+          "count": 2,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "33-DE/fde5fd38-063a-47e0-a613-87fdbc669532.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/fde5fd38-063a-47e0-a613-87fdbc669532/file"
+        },
+        {
+          "mediaID": "f630e146-f8be-4490-aa0b-0d372eb794a8",
+          "timestamp": "2024-06-05T16:26:21Z",
+          "eventID": "fad4e008-883e-4917-a31e-91474c35d90c",
+          "species": [
+            "Dama dama"
+          ],
+          "count": 2,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "33-DE/f630e146-f8be-4490-aa0b-0d372eb794a8.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/f630e146-f8be-4490-aa0b-0d372eb794a8/file"
+        },
+        {
+          "mediaID": "059c23e5-d73a-4f2a-964d-93033ba2f45f",
+          "timestamp": "2024-06-10T10:23:27Z",
+          "eventID": null,
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "33-DE/059c23e5-d73a-4f2a-964d-93033ba2f45f.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/059c23e5-d73a-4f2a-964d-93033ba2f45f/file"
+        },
+        {
+          "mediaID": "f39c5749-c21d-473c-b94b-c35708e9d7e0",
+          "timestamp": "2024-07-30T12:55:56Z",
+          "eventID": null,
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "33-DE/f39c5749-c21d-473c-b94b-c35708e9d7e0.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/f39c5749-c21d-473c-b94b-c35708e9d7e0/file"
+        }
+      ],
+      "role": "archived"
+    },
+    {
+      "deploymentID": "d6bcefd8-9ce7-497e-b35d-580eccb605b2",
+      "locationName": "67-DE",
+      "latitude": 53.593586,
+      "longitude": 14.29314,
+      "cameraHeight": 0.5,
+      "cameraModel": "Reconyx-HC600 HYPERFIRE",
+      "deploymentStart": "2024-08-13T12:45:58Z",
+      "deploymentEnd": "2024-10-22T13:18:58Z",
+      "imageCount": 11,
+      "animalImageCount": 9,
+      "blankImageCount": 2,
+      "ortho": {
+        "path": "67-DE/ortho.png",
+        "meta": "67-DE/ortho.json"
+      },
+      "images": [
+        {
+          "mediaID": "205e556a-49dc-4d15-8fec-975c8848fa2c",
+          "timestamp": "2024-10-14T05:45:29Z",
+          "eventID": "e48c28a5-0831-4943-a75a-15615a58ebe1",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 4,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "67-DE/205e556a-49dc-4d15-8fec-975c8848fa2c.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/205e556a-49dc-4d15-8fec-975c8848fa2c/file"
+        },
+        {
+          "mediaID": "90725b72-63b4-4504-81c7-57f955b2b64d",
+          "timestamp": "2024-10-14T05:45:30Z",
+          "eventID": "e48c28a5-0831-4943-a75a-15615a58ebe1",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 4,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "67-DE/90725b72-63b4-4504-81c7-57f955b2b64d.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/90725b72-63b4-4504-81c7-57f955b2b64d/file"
+        },
+        {
+          "mediaID": "b2dc6a56-98da-407e-93c8-56afffadc479",
+          "timestamp": "2024-10-14T05:45:31Z",
+          "eventID": "e48c28a5-0831-4943-a75a-15615a58ebe1",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 4,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "67-DE/b2dc6a56-98da-407e-93c8-56afffadc479.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/b2dc6a56-98da-407e-93c8-56afffadc479/file"
+        },
+        {
+          "mediaID": "c8a08520-9f17-4f49-bafd-c0c0e237e4dc",
+          "timestamp": "2024-10-14T05:45:32Z",
+          "eventID": "e48c28a5-0831-4943-a75a-15615a58ebe1",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 4,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "67-DE/c8a08520-9f17-4f49-bafd-c0c0e237e4dc.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/c8a08520-9f17-4f49-bafd-c0c0e237e4dc/file"
+        },
+        {
+          "mediaID": "40838e9f-c954-4d40-adce-26e99d14e0ce",
+          "timestamp": "2024-10-14T05:45:33Z",
+          "eventID": "e48c28a5-0831-4943-a75a-15615a58ebe1",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 4,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "67-DE/40838e9f-c954-4d40-adce-26e99d14e0ce.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/40838e9f-c954-4d40-adce-26e99d14e0ce/file"
+        },
+        {
+          "mediaID": "0fde008b-2fcc-47e3-a852-0826e0e1662b",
+          "timestamp": "2024-10-14T05:45:34Z",
+          "eventID": "e48c28a5-0831-4943-a75a-15615a58ebe1",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 4,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "67-DE/0fde008b-2fcc-47e3-a852-0826e0e1662b.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/0fde008b-2fcc-47e3-a852-0826e0e1662b/file"
+        },
+        {
+          "mediaID": "d02427a4-a182-4b26-9230-eb734079bbb3",
+          "timestamp": "2024-10-16T06:12:43Z",
+          "eventID": "b766460c-6c44-4da9-a8e1-c7436557ec57",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "67-DE/d02427a4-a182-4b26-9230-eb734079bbb3.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/d02427a4-a182-4b26-9230-eb734079bbb3/file"
+        },
+        {
+          "mediaID": "3bdb6a87-9f63-441d-abdc-3f1e5dca155a",
+          "timestamp": "2024-10-16T06:12:45Z",
+          "eventID": "b766460c-6c44-4da9-a8e1-c7436557ec57",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "67-DE/3bdb6a87-9f63-441d-abdc-3f1e5dca155a.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/3bdb6a87-9f63-441d-abdc-3f1e5dca155a/file"
+        },
+        {
+          "mediaID": "82af0827-7424-4d8b-a3b3-e65df68ed311",
+          "timestamp": "2024-10-16T06:12:45Z",
+          "eventID": "b766460c-6c44-4da9-a8e1-c7436557ec57",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "67-DE/82af0827-7424-4d8b-a3b3-e65df68ed311.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/82af0827-7424-4d8b-a3b3-e65df68ed311/file"
+        },
+        {
+          "mediaID": "5604859c-bf31-4536-b3e4-7852dc8db2e8",
+          "timestamp": "2024-10-13T05:39:17Z",
+          "eventID": null,
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "67-DE/5604859c-bf31-4536-b3e4-7852dc8db2e8.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/5604859c-bf31-4536-b3e4-7852dc8db2e8/file"
+        },
+        {
+          "mediaID": "3242c7f4-cd00-4c35-b16d-216fef16ba83",
+          "timestamp": "2024-10-13T11:01:43Z",
+          "eventID": null,
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "67-DE/3242c7f4-cd00-4c35-b16d-216fef16ba83.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/3242c7f4-cd00-4c35-b16d-216fef16ba83/file"
+        }
+      ],
+      "role": "demo",
+      "cluster": "72-DE"
+    },
+    {
+      "deploymentID": "76abc5f6-794c-4ba9-b9de-72401db10beb",
+      "locationName": "62-DE",
+      "latitude": 53.582999,
+      "longitude": 14.29082,
+      "cameraHeight": 0.5,
+      "cameraModel": "Reconyx-HC600 HYPERFIRE",
+      "deploymentStart": "2024-06-01T13:02:57Z",
+      "deploymentEnd": "2024-10-22T12:55:30Z",
+      "imageCount": 14,
+      "animalImageCount": 12,
+      "blankImageCount": 2,
+      "ortho": {
+        "path": "62-DE/ortho.png",
+        "meta": "62-DE/ortho.json"
+      },
+      "images": [
+        {
+          "mediaID": "feeb788d-e6af-4de7-a985-898924238592",
+          "timestamp": "2024-07-29T14:18:00Z",
+          "eventID": "0a9ab50b-c846-4546-992d-441210b50198",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 9,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "62-DE/feeb788d-e6af-4de7-a985-898924238592.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/feeb788d-e6af-4de7-a985-898924238592/file"
+        },
+        {
+          "mediaID": "bb7a6c10-5ef9-4fcd-a63c-70ce2346809f",
+          "timestamp": "2024-07-29T14:18:01Z",
+          "eventID": "0a9ab50b-c846-4546-992d-441210b50198",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 9,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "62-DE/bb7a6c10-5ef9-4fcd-a63c-70ce2346809f.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/bb7a6c10-5ef9-4fcd-a63c-70ce2346809f/file"
+        },
+        {
+          "mediaID": "35a8e9f6-ca9b-4ba7-85d6-4921322799d9",
+          "timestamp": "2024-07-29T14:18:02Z",
+          "eventID": "0a9ab50b-c846-4546-992d-441210b50198",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 9,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "62-DE/35a8e9f6-ca9b-4ba7-85d6-4921322799d9.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/35a8e9f6-ca9b-4ba7-85d6-4921322799d9/file"
+        },
+        {
+          "mediaID": "2af678c5-d619-426e-8401-73c7977318bb",
+          "timestamp": "2024-08-16T04:25:40Z",
+          "eventID": "e149b0e0-5f97-417f-99ce-60e5fb321c6c",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 8,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "62-DE/2af678c5-d619-426e-8401-73c7977318bb.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/2af678c5-d619-426e-8401-73c7977318bb/file"
+        },
+        {
+          "mediaID": "8af73b46-0f9c-493a-a891-53eae447d6e0",
+          "timestamp": "2024-08-16T04:25:42Z",
+          "eventID": "e149b0e0-5f97-417f-99ce-60e5fb321c6c",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 8,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "62-DE/8af73b46-0f9c-493a-a891-53eae447d6e0.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/8af73b46-0f9c-493a-a891-53eae447d6e0/file"
+        },
+        {
+          "mediaID": "d477c3df-af54-420e-8133-ba53384aa9b0",
+          "timestamp": "2024-08-16T04:25:42Z",
+          "eventID": "e149b0e0-5f97-417f-99ce-60e5fb321c6c",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 8,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "62-DE/d477c3df-af54-420e-8133-ba53384aa9b0.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/d477c3df-af54-420e-8133-ba53384aa9b0/file"
+        },
+        {
+          "mediaID": "e25700b9-1264-45c0-827f-f7c03ac7c1e5",
+          "timestamp": "2024-09-03T16:52:14Z",
+          "eventID": "22cef647-43af-4af2-9b4e-fab439c47ad7",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 6,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "62-DE/e25700b9-1264-45c0-827f-f7c03ac7c1e5.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/e25700b9-1264-45c0-827f-f7c03ac7c1e5/file"
+        },
+        {
+          "mediaID": "907d2242-d884-46eb-a005-943baab5955a",
+          "timestamp": "2024-09-03T16:52:15Z",
+          "eventID": "22cef647-43af-4af2-9b4e-fab439c47ad7",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 6,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "62-DE/907d2242-d884-46eb-a005-943baab5955a.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/907d2242-d884-46eb-a005-943baab5955a/file"
+        },
+        {
+          "mediaID": "356ff062-22b5-4a55-8ede-91c1756efee3",
+          "timestamp": "2024-09-03T16:52:16Z",
+          "eventID": "22cef647-43af-4af2-9b4e-fab439c47ad7",
+          "species": [
+            "Sus scrofa"
+          ],
+          "count": 6,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "62-DE/356ff062-22b5-4a55-8ede-91c1756efee3.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/356ff062-22b5-4a55-8ede-91c1756efee3/file"
+        },
+        {
+          "mediaID": "0190fa83-c36e-43f2-a5fa-a489e59b8a72",
+          "timestamp": "2024-07-26T04:38:09Z",
+          "eventID": "ecfa33de-c93a-4b5b-82dc-7cb33441f092",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "62-DE/0190fa83-c36e-43f2-a5fa-a489e59b8a72.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/0190fa83-c36e-43f2-a5fa-a489e59b8a72/file"
+        },
+        {
+          "mediaID": "35c4a069-b7b6-44c8-bb78-9e80fcf31326",
+          "timestamp": "2024-07-26T04:38:11Z",
+          "eventID": "ecfa33de-c93a-4b5b-82dc-7cb33441f092",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "62-DE/35c4a069-b7b6-44c8-bb78-9e80fcf31326.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/35c4a069-b7b6-44c8-bb78-9e80fcf31326/file"
+        },
+        {
+          "mediaID": "3b5c41c7-935d-462a-83cf-b19c96fbe30e",
+          "timestamp": "2024-07-26T04:38:11Z",
+          "eventID": "ecfa33de-c93a-4b5b-82dc-7cb33441f092",
+          "species": [
+            "Capreolus capreolus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "62-DE/3b5c41c7-935d-462a-83cf-b19c96fbe30e.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/3b5c41c7-935d-462a-83cf-b19c96fbe30e/file"
+        },
+        {
+          "mediaID": "5d6cdc5f-7866-4ee4-89df-6b4b7e7c8c0a",
+          "timestamp": "2024-07-01T11:10:09Z",
+          "eventID": null,
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "62-DE/5d6cdc5f-7866-4ee4-89df-6b4b7e7c8c0a.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/5d6cdc5f-7866-4ee4-89df-6b4b7e7c8c0a/file"
+        },
+        {
+          "mediaID": "dc2f12ce-cec0-49a8-a594-5d3b2d8d6972",
+          "timestamp": "2024-07-01T11:11:06Z",
+          "eventID": null,
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "62-DE/dc2f12ce-cec0-49a8-a594-5d3b2d8d6972.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/dc2f12ce-cec0-49a8-a594-5d3b2d8d6972/file"
+        }
+      ],
+      "role": "demo",
+      "cluster": "72-DE"
+    },
+    {
+      "deploymentID": "4426c3df-731e-4d8a-8123-169cd9b6b2e3",
+      "locationName": "68-B-",
+      "latitude": 53.594994,
+      "longitude": 14.317296,
+      "cameraHeight": 0.5,
+      "cameraModel": "Reconyx-HC600 HYPERFIRE",
+      "deploymentStart": "2024-07-03T13:07:32Z",
+      "deploymentEnd": "2024-10-24T13:50:19Z",
+      "imageCount": 14,
+      "animalImageCount": 12,
+      "blankImageCount": 2,
+      "ortho": {
+        "path": "68-B-/ortho.png",
+        "meta": "68-B-/ortho.json"
+      },
+      "images": [
+        {
+          "mediaID": "efc5ba61-bb0a-4c18-b16e-5cccaf1731ad",
+          "timestamp": "2024-08-02T05:50:17Z",
+          "eventID": "a41a037c-cab4-4cd4-93ee-6dfd4cfb33ee",
+          "species": [
+            "Cervus elaphus"
+          ],
+          "count": 3,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "68-B-/efc5ba61-bb0a-4c18-b16e-5cccaf1731ad.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/efc5ba61-bb0a-4c18-b16e-5cccaf1731ad/file"
+        },
+        {
+          "mediaID": "9bac4bc5-9c9b-407c-bbe7-bdafac5656cb",
+          "timestamp": "2024-08-02T05:50:18Z",
+          "eventID": "a41a037c-cab4-4cd4-93ee-6dfd4cfb33ee",
+          "species": [
+            "Cervus elaphus"
+          ],
+          "count": 3,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "68-B-/9bac4bc5-9c9b-407c-bbe7-bdafac5656cb.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/9bac4bc5-9c9b-407c-bbe7-bdafac5656cb/file"
+        },
+        {
+          "mediaID": "fe6ff54d-b341-432d-821b-6f2c86127af0",
+          "timestamp": "2024-08-02T05:50:19Z",
+          "eventID": "a41a037c-cab4-4cd4-93ee-6dfd4cfb33ee",
+          "species": [
+            "Cervus elaphus"
+          ],
+          "count": 3,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "68-B-/fe6ff54d-b341-432d-821b-6f2c86127af0.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/fe6ff54d-b341-432d-821b-6f2c86127af0/file"
+        },
+        {
+          "mediaID": "ed365d98-d50f-442c-8483-154bc4cb425d",
+          "timestamp": "2024-07-15T06:10:34Z",
+          "eventID": "26396543-f532-4db9-b3e6-cd663c50f2cd",
+          "species": [
+            "Cervus elaphus"
+          ],
+          "count": 2,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "68-B-/ed365d98-d50f-442c-8483-154bc4cb425d.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/ed365d98-d50f-442c-8483-154bc4cb425d/file"
+        },
+        {
+          "mediaID": "ac1e3e89-62cc-46d3-88f1-442f81475177",
+          "timestamp": "2024-07-15T06:10:35Z",
+          "eventID": "26396543-f532-4db9-b3e6-cd663c50f2cd",
+          "species": [
+            "Cervus elaphus"
+          ],
+          "count": 2,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "68-B-/ac1e3e89-62cc-46d3-88f1-442f81475177.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/ac1e3e89-62cc-46d3-88f1-442f81475177/file"
+        },
+        {
+          "mediaID": "c3717824-83ed-4b9a-8750-dddea82e8d9c",
+          "timestamp": "2024-07-15T06:10:36Z",
+          "eventID": "26396543-f532-4db9-b3e6-cd663c50f2cd",
+          "species": [
+            "Cervus elaphus"
+          ],
+          "count": 2,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "68-B-/c3717824-83ed-4b9a-8750-dddea82e8d9c.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/c3717824-83ed-4b9a-8750-dddea82e8d9c/file"
+        },
+        {
+          "mediaID": "a9240101-737a-4176-8a17-2054f4333316",
+          "timestamp": "2024-07-15T06:19:24Z",
+          "eventID": "9326cf4d-d662-4688-b380-3cf3091c9045",
+          "species": [
+            "Cervus elaphus"
+          ],
+          "count": 2,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "68-B-/a9240101-737a-4176-8a17-2054f4333316.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/a9240101-737a-4176-8a17-2054f4333316/file"
+        },
+        {
+          "mediaID": "b7c07faf-a258-4b7d-94be-248a3b1ab640",
+          "timestamp": "2024-07-15T06:19:26Z",
+          "eventID": "9326cf4d-d662-4688-b380-3cf3091c9045",
+          "species": [
+            "Cervus elaphus"
+          ],
+          "count": 2,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "68-B-/b7c07faf-a258-4b7d-94be-248a3b1ab640.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/b7c07faf-a258-4b7d-94be-248a3b1ab640/file"
+        },
+        {
+          "mediaID": "5f1c7aba-2857-4d77-848a-74c35162f853",
+          "timestamp": "2024-07-15T06:19:26Z",
+          "eventID": "9326cf4d-d662-4688-b380-3cf3091c9045",
+          "species": [
+            "Cervus elaphus"
+          ],
+          "count": 2,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "68-B-/5f1c7aba-2857-4d77-848a-74c35162f853.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/5f1c7aba-2857-4d77-848a-74c35162f853/file"
+        },
+        {
+          "mediaID": "96e45c2d-a492-4284-84e5-61a11bb49662",
+          "timestamp": "2024-07-18T05:07:32Z",
+          "eventID": "22036006-315a-4b06-a7cb-d40d0f9f4f3c",
+          "species": [
+            "Cervus elaphus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "68-B-/96e45c2d-a492-4284-84e5-61a11bb49662.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/96e45c2d-a492-4284-84e5-61a11bb49662/file"
+        },
+        {
+          "mediaID": "afe9a35e-180a-4caa-9420-1a49a6360af0",
+          "timestamp": "2024-07-18T05:07:33Z",
+          "eventID": "22036006-315a-4b06-a7cb-d40d0f9f4f3c",
+          "species": [
+            "Cervus elaphus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "68-B-/afe9a35e-180a-4caa-9420-1a49a6360af0.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/afe9a35e-180a-4caa-9420-1a49a6360af0/file"
+        },
+        {
+          "mediaID": "eb876c34-ff99-4955-b58b-4c0446d35f0a",
+          "timestamp": "2024-07-18T05:07:34Z",
+          "eventID": "22036006-315a-4b06-a7cb-d40d0f9f4f3c",
+          "species": [
+            "Cervus elaphus"
+          ],
+          "count": 1,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "animal",
+          "localPath": "68-B-/eb876c34-ff99-4955-b58b-4c0446d35f0a.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/eb876c34-ff99-4955-b58b-4c0446d35f0a/file"
+        },
+        {
+          "mediaID": "5b76f360-b302-46bb-b1f7-a73078e5b881",
+          "timestamp": "2024-08-02T05:56:31Z",
+          "eventID": null,
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "68-B-/5b76f360-b302-46bb-b1f7-a73078e5b881.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/5b76f360-b302-46bb-b1f7-a73078e5b881/file"
+        },
+        {
+          "mediaID": "405ebd2f-fa56-444a-af07-0cac6cc59e45",
+          "timestamp": "2024-08-02T05:56:33Z",
+          "eventID": null,
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "68-B-/405ebd2f-fa56-444a-af07-0cac6cc59e45.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/405ebd2f-fa56-444a-af07-0cac6cc59e45/file"
+        }
+      ],
+      "role": "demo",
+      "cluster": "72-DE"
+    },
+    {
+      "deploymentID": "19bfe55f-2c81-43e6-9a7f-05192178ceb8",
+      "locationName": "63-PL",
+      "latitude": 53.58196215,
+      "longitude": 14.31255932,
+      "cameraHeight": 0.5,
+      "cameraModel": "Reconyx-HC600 HYPERFIRE",
+      "deploymentStart": "2024-06-04T10:20:48Z",
+      "deploymentEnd": "2024-10-24T14:10:26Z",
+      "imageCount": 2,
+      "animalImageCount": 0,
+      "blankImageCount": 2,
+      "ortho": {
+        "path": "63-PL/ortho.png",
+        "meta": "63-PL/ortho.json"
+      },
+      "images": [
+        {
+          "mediaID": "9f9b0276-6ba2-4f0b-8b2b-8abe5bf6a5b4",
+          "timestamp": "2024-06-09T05:20:01Z",
+          "eventID": null,
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "63-PL/9f9b0276-6ba2-4f0b-8b2b-8abe5bf6a5b4.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/9f9b0276-6ba2-4f0b-8b2b-8abe5bf6a5b4/file"
+        },
+        {
+          "mediaID": "7ca7e818-a3bf-4d3a-9774-bdf25a82dd99",
+          "timestamp": "2024-07-02T05:50:01Z",
+          "eventID": null,
+          "species": [],
+          "count": 0,
+          "bboxX": null,
+          "bboxY": null,
+          "kind": "blank",
+          "localPath": "63-PL/7ca7e818-a3bf-4d3a-9774-bdf25a82dd99.jpg",
+          "sourceUrl": "https://multimedia.agouti.eu/assets/7ca7e818-a3bf-4d3a-9774-bdf25a82dd99/file"
+        }
+      ],
+      "role": "demo",
+      "cluster": "72-DE"
+    }
+  ]
+}
