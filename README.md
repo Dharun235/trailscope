@@ -6,7 +6,7 @@ Team 8 · Gothenburg Fixathon 2026 · Challenge 1A · [Pitch deck](https://docs.
 
 ## Demo video
 
-[**▶ Watch the 60 s demo**](video/trailscope-demo.mp4): the pitch video with a screen recording of the app.
+[**▶ Watch the 60 s demo on YouTube**](https://youtu.be/tse_wUUsBrk) (or [the file](video/trailscope-demo.mp4)): the pitch video with a screen recording of the app.
 
 ## Features
 
