@@ -17,3 +17,6 @@ outputs/
 # OS / editors
 .DS_Store
 .claude/settings.local.json
+
+# Raw video sources (only the final cut video/trailscope-demo.mp4 is committed)
+video/source/

@@ -4,6 +4,10 @@ Trail-camera photos → which animal, how far from the camera, and where on the 
 
 Team 8 · Gothenburg Fixathon 2026 · Challenge 1A · [Pitch deck](https://docs.google.com/presentation/d/1QYMO5GXR5DnzmnnNHxJL2y9fZOLH5NeGN6oM2W774rA)
 
+## Demo video
+
+[**▶ Watch the 60 s demo**](video/trailscope-demo.mp4): the pitch video with a screen recording of the app.
+
 ## Features
 
 - **Species.** Google SpeciesNet finds each animal and names it, limited to species living in the camera's country.
